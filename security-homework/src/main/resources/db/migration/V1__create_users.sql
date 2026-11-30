@@ -1,0 +1,6 @@
+CREATE TABLE users (
+    id       BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+    email    VARCHAR(255) NOT NULL UNIQUE CHECK (email = LOWER(email)),
+    password VARCHAR(100) NOT NULL,
+    enabled  BOOLEAN      NOT NULL DEFAULT TRUE
+);

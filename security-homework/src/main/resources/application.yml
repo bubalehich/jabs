@@ -1,7 +1,11 @@
 spring:
   application:
     name: security-app
-  security:
-    user:
-      name: user@example.com
-      password: password
+  datasource:
+    url: jdbc:postgresql://localhost:5432/security
+    username: security
+    password: security
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
