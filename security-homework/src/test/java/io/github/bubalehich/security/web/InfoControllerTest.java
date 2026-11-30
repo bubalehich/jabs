@@ -22,7 +22,7 @@ class InfoControllerTest {
 
 	@Test
 	void returnsStatsForAuthenticatedUser() {
-		assertThat(mvc.get().uri("/info").with(httpBasic("user@example.com", "password")))
+		assertThat(mvc.get().uri("/info").with(httpBasic("info@example.com", "password")))
 				.hasStatusOk()
 				.bodyJson()
 				.hasPathSatisfying("$.application", value -> value.assertThat().isEqualTo("MVC application"))
@@ -32,7 +32,7 @@ class InfoControllerTest {
 
 	@Test
 	void rejectsWrongPassword() {
-		assertThat(mvc.get().uri("/info").with(httpBasic("user@example.com", "wrong")))
+		assertThat(mvc.get().uri("/info").with(httpBasic("info@example.com", "wrong")))
 				.hasStatus(401);
 	}
 

@@ -1,0 +1,38 @@
+body {
+    font-family: system-ui, sans-serif;
+    background: #f4f5f7;
+    color: #1f2328;
+    margin: 0;
+}
+
+main {
+    max-width: 360px;
+    margin: 64px auto;
+    padding: 24px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+form {
+    display: grid;
+    gap: 12px;
+}
+
+label {
+    display: grid;
+    gap: 4px;
+}
+
+input, button {
+    font: inherit;
+    padding: 8px;
+}
+
+.error {
+    color: #b42318;
+}
+
+.info {
+    color: #1a7f37;
+}
